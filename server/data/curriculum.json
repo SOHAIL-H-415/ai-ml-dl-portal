@@ -1,0 +1,1307 @@
+[
+  {
+    "id": 1,
+    "title": "WEEK 1 — Math for AI (Linear Algebra + Calculus Basics)",
+    "description": "You’ll learn the math that actually shows up inside ML models. No textbook flexing.",
+    "days": [
+      {
+        "id": 1,
+        "title": "Vectors & Vector Operations",
+        "videos": [
+          {
+            "title": "Scalars, Vectors, Matrices",
+            "url": "https://www.youtube.com/watch?v=wvW4fAFUUWE"
+          },
+          {
+            "title": "Linear Algebra for AI",
+            "url": "https://www.youtube.com/watch?v=kZwSqZuBMGg"
+          }
+        ],
+        "practice": [
+          "Add, subtract, dot-product vectors in NumPy.",
+          "Create a small program that takes 2 vectors and prints similarity."
+        ],
+        "project": ""
+      },
+      {
+        "id": 2,
+        "title": "Matrices & Matrix Multiplication",
+        "videos": [
+          {
+            "title": "Matrix operations for ML",
+            "url": "https://www.youtube.com/watch?v=N1Pvj4CZT1M"
+          }
+        ],
+        "practice": [
+          "Multiply matrices in NumPy",
+          "Build a matrix → vector transformation"
+        ],
+        "project": ""
+      },
+      {
+        "id": 3,
+        "title": "Functions & Derivatives (ML Calculus)",
+        "videos": [
+          {
+            "title": "Derivatives explained visually",
+            "url": "https://www.youtube.com/watch?v=ygGg3RkGIIM"
+          }
+        ],
+        "practice": [
+          "Derivative of x², 3x+5, sin(x)",
+          "Plot slope using Python (matplotlib)"
+        ],
+        "project": ""
+      },
+      {
+        "id": 4,
+        "title": "Gradient Descent Concept",
+        "videos": [
+          {
+            "title": "Gradient Descent Explained",
+            "url": "https://www.youtube.com/watch?v=sDv4f4s2SB8"
+          }
+        ],
+        "practice": [
+          "Implement a SIMPLE gradient descent in Python",
+          "Update w, b manually and watch loss drop"
+        ],
+        "project": ""
+      },
+      {
+        "id": 5,
+        "title": "ML Math Review + Mini Project",
+        "videos": [],
+        "practice": [],
+        "project": "Implement gradient descent to fit a straight line manually. (No ML libraries allowed — pure Python + NumPy.)"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "WEEK 2 — NUMPY + PANDAS (Data Foundations)",
+    "description": "You’ll get comfortable manipulating real-world data.",
+    "days": [
+      {
+        "id": 1,
+        "title": "NumPy Basics",
+        "videos": [
+          {
+            "title": "NumPy Tutorial",
+            "url": "https://www.youtube.com/watch?v=FniLzpaSFGk"
+          }
+        ],
+        "practice": [
+          "Arrays",
+          "Slicing",
+          "Broadcasting",
+          "Aggregations"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Pandas Basics",
+        "videos": [
+          {
+            "title": "Pandas Full Tutorial",
+            "url": "https://www.youtube.com/watch?v=2uvysYbKdjM"
+          }
+        ],
+        "practice": [
+          "Read CSV",
+          "Drop NA",
+          "Replace values",
+          "GroupBy and aggregate"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Data Cleaning",
+        "videos": [
+          {
+            "title": "Pandas for Data Cleaning",
+            "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI"
+          }
+        ],
+        "practice": [
+          "Clean a messy dataset",
+          "Convert types",
+          "One-hot encode columns"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Data Visualization (Matplotlib)",
+        "videos": [
+          {
+            "title": "Matplotlib crash course",
+            "url": "https://www.youtube.com/watch?v=3Xc3CA655Y4"
+          }
+        ],
+        "practice": [
+          "Scatter",
+          "Line",
+          "Histogram",
+          "Correlation heatmap"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Week Project",
+        "videos": [],
+        "practice": [
+          "Clean it",
+          "Explore it",
+          "Visualize it",
+          "Summarize findings"
+        ],
+        "project": "Dataset: Titanic / Iris / any simple Kaggle dataset. Full EDA."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "WEEK 3 — CORE ML CONCEPTS",
+    "description": "Regression, loss, training loop — the real ML engine.",
+    "days": [
+      {
+        "id": 1,
+        "title": "Linear Regression",
+        "videos": [
+          {
+            "title": "Linear Regression with code",
+            "url": "https://www.youtube.com/watch?v=RfB2PdGtcfg"
+          }
+        ],
+        "practice": [
+          "Fit linear regression in sklearn",
+          "Plot predictions vs real"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Loss Functions",
+        "videos": [
+          {
+            "title": "Regression basics + loss",
+            "url": "https://www.youtube.com/watch?v=JcI5Vnw0b2c"
+          }
+        ],
+        "practice": [
+          "Compute MSE manually",
+          "Visualize loss curve"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Training & Testing",
+        "videos": [
+          {
+            "title": "Regression tutorial",
+            "url": "https://www.youtube.com/watch?v=XA3OaoW86R8"
+          }
+        ],
+        "practice": [
+          "Train-test split",
+          "Cross validation",
+          "Model evaluation"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Logistic Regression (Classification)",
+        "videos": [
+          {
+            "title": "Best intro to Logistic Regression",
+            "url": "https://www.youtube.com/watch?v=yIYKR4sgzI8"
+          }
+        ],
+        "practice": [
+          "Train a binary classifier",
+          "Plot decision boundary"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Week Project",
+        "videos": [],
+        "practice": [],
+        "project": "Build a salary-prediction ML model. Prepare dataset, train, evaluate, export."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "WEEK 4 — CLASSICAL ML ALGORITHMS + PROJECT",
+    "description": "This week builds the mental foundation for Deep Learning later.",
+    "days": [
+      {
+        "id": 1,
+        "title": "Classification Algorithms",
+        "videos": [
+          {
+            "title": "ML Algorithms overview",
+            "url": "https://www.youtube.com/watch?v=7kyNYMwfYdw"
+          }
+        ],
+        "practice": [
+          "KNN",
+          "Decision Trees",
+          "SVM"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Tree Models",
+        "videos": [
+          {
+            "title": "ML algorithms in 17 minutes",
+            "url": "https://www.youtube.com/watch?v=E0Hmnixke2g"
+          }
+        ],
+        "practice": [
+          "Train decision tree",
+          "Visualize tree",
+          "Measure accuracy"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "KNN Classifier",
+        "videos": [
+          {
+            "title": "KNN explained fast",
+            "url": "https://www.youtube.com/watch?v=HVXime0nQeI"
+          }
+        ],
+        "practice": [
+          "Build KNN",
+          "Compare with logistic regression"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "SVM Classifier",
+        "videos": [
+          {
+            "title": "SVM explained easy",
+            "url": "https://www.youtube.com/watch?v=efR1C6CvhmE"
+          }
+        ],
+        "practice": [
+          "Train SVM",
+          "Visualize margins"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Week Project (Big)",
+        "videos": [],
+        "practice": [],
+        "project": "Choose ANY dataset. Build a full ML pipeline: Clean, Explore, Train, Evaluate, Present Results."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "WEEK 5 — Neural Network Basics",
+    "description": "Goal: Understand neurons, weights, biases, activation, forward/backprop.",
+    "days": [
+      {
+        "id": 1,
+        "title": "What is a Neural Network?",
+        "videos": [
+          {
+            "title": "Neurons, weights, bias",
+            "url": "https://www.youtube.com/watch?v=aircAruvnKk"
+          },
+          {
+            "title": "Intuition of deep learning",
+            "url": "https://www.youtube.com/watch?v=bj1fh3BvqSU"
+          }
+        ],
+        "practice": [
+          "Build a single neuron in Python"
+        ],
+        "project": ""
+      },
+      {
+        "id": 2,
+        "title": "Forward Propagation",
+        "videos": [
+          {
+            "title": "How the network makes predictions",
+            "url": "https://www.youtube.com/watch?v=Ilg3gGewQ5U"
+          },
+          {
+            "title": "Dot product refresher",
+            "url": "https://www.youtube.com/watch?v=TrN8I9i3BZA"
+          }
+        ],
+        "practice": [
+          "Implement forward pass with NumPy"
+        ],
+        "project": ""
+      },
+      {
+        "id": 3,
+        "title": "Loss Functions",
+        "videos": [
+          {
+            "title": "MSE, cross entropy, softmax",
+            "url": "https://www.youtube.com/watch?v=0Lio9Mt7Uo8"
+          }
+        ],
+        "practice": [
+          "Compute loss manually for small examples"
+        ],
+        "project": ""
+      },
+      {
+        "id": 4,
+        "title": "Backpropagation",
+        "videos": [
+          {
+            "title": "Backprop explained visually",
+            "url": "https://www.youtube.com/watch?v=tIeHLnjs5U8"
+          }
+        ],
+        "practice": [
+          "Do backprop for a 2-layer NN on paper + NumPy"
+        ],
+        "project": ""
+      },
+      {
+        "id": 5,
+        "title": "Activation Functions",
+        "videos": [
+          {
+            "title": "RELU, Sigmoid",
+            "url": "https://www.youtube.com/watch?v=-7scQpJT7uo"
+          }
+        ],
+        "practice": [
+          "Implement activations + plot them"
+        ],
+        "project": ""
+      },
+      {
+        "id": 6,
+        "title": "Gradient Descent + Optimization",
+        "videos": [
+          {
+            "title": "Types of Optimizers",
+            "url": "https://www.youtube.com/watch?v=sDv4f4s2SB8"
+          }
+        ],
+        "practice": [
+          "Code gradient descent manually."
+        ],
+        "project": ""
+      },
+      {
+        "id": 7,
+        "title": "Mini Project (from scratch)",
+        "videos": [
+          {
+            "title": "Guide",
+            "url": "https://www.youtube.com/watch?v=w8yWXqWQYmU"
+          }
+        ],
+        "practice": [],
+        "project": "Build a neural network from scratch (NumPy) to classify MNIST."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "WEEK 6 — PyTorch Neural Networks",
+    "description": "Goal: Learn PyTorch, training loops, datasets.",
+    "days": [
+      {
+        "id": 8,
+        "title": "PyTorch Basics",
+        "videos": [
+          {
+            "title": "Tensors, GPU",
+            "url": "https://www.youtube.com/watch?v=V_xro1bcAuA"
+          }
+        ],
+        "practice": [
+          "Tensor ops on CPU + CUDA"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Build Your First PyTorch Neural Network",
+        "videos": [
+          {
+            "title": "Build NN",
+            "url": "https://www.youtube.com/watch?v=SpCL87TOVpM"
+          }
+        ],
+        "practice": [
+          "Build a 2-layer classifier"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Dataset + DataLoader",
+        "videos": [
+          {
+            "title": "Data Loading",
+            "url": "https://www.youtube.com/watch?v=6fUSlNo2a6s"
+          }
+        ],
+        "practice": [
+          "Load MNIST with DataLoader"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Training Loop",
+        "videos": [
+          {
+            "title": "Training Loop",
+            "url": "https://www.youtube.com/watch?v=EMX2dS2h15E"
+          }
+        ],
+        "practice": [
+          "Write full training loop"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Model Saving & Loading",
+        "videos": [
+          {
+            "title": "Save/Load",
+            "url": "https://www.youtube.com/watch?v=zp8clK9yCro"
+          }
+        ],
+        "practice": [
+          "Save your MNIST model"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Overfitting + Regularization",
+        "videos": [
+          {
+            "title": "Dropout/BN",
+            "url": "https://www.youtube.com/watch?v=SYJ4L3WcnE8"
+          }
+        ],
+        "practice": [
+          "Try dropout/BachNorm"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Mini Project (PyTorch MNIST classifier)",
+        "videos": [
+          {
+            "title": "Guide",
+            "url": "https://www.youtube.com/watch?v=5_qcR5JDJgc"
+          }
+        ],
+        "practice": [],
+        "project": "End-to-end PyTorch MNIST classifier."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "WEEK 7 — CNNs for Computer Vision",
+    "description": "Goal: Master convolution, filters, pooling, build CNNs.",
+    "days": [
+      {
+        "id": 15,
+        "title": "Convolutions Explained Visually",
+        "videos": [
+          {
+            "title": "Convolutions",
+            "url": "https://www.youtube.com/watch?v=KuXjwB4LzSA"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 16,
+        "title": "CNN Layer Types",
+        "videos": [
+          {
+            "title": "Layers",
+            "url": "https://www.youtube.com/watch?v=m8pOnJx0P0o"
+          }
+        ],
+        "practice": [
+          "Conv",
+          "Pool",
+          "Flatten",
+          "Dense"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "CNN Architectures",
+        "videos": [
+          {
+            "title": "LeNet to ResNet",
+            "url": "https://www.youtube.com/watch?v=DAOcjicFr1Y"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 18,
+        "title": "Build CNN in PyTorch",
+        "videos": [
+          {
+            "title": "Build CNN",
+            "url": "https://www.youtube.com/watch?v=5_qcR5JDJgc"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 19,
+        "title": "Data Augmentation",
+        "videos": [
+          {
+            "title": "Augmentation",
+            "url": "https://www.youtube.com/watch?v=Z1xvAZve9aE"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 20,
+        "title": "Train CNN on CIFAR-10",
+        "videos": [
+          {
+            "title": "CIFAR-10",
+            "url": "https://www.youtube.com/watch?v=OV0mYe9v2rE"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 21,
+        "title": "Mini Project (Image Classifier)",
+        "videos": [
+          {
+            "title": "Guide",
+            "url": "https://www.youtube.com/watch?v=ovB0fpHiykA"
+          }
+        ],
+        "practice": [],
+        "project": "Do an end-to-end CNN project."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "WEEK 8 — RNN, LSTM, Sequence Models",
+    "description": "Goal: Understand text/time sequence modeling, build LSTMs.",
+    "days": [
+      {
+        "id": 22,
+        "title": "What Are Sequences?",
+        "videos": [
+          {
+            "title": "Sequences",
+            "url": "https://www.youtube.com/watch?v=AsNTP8Kwu80"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 23,
+        "title": "RNN Explained",
+        "videos": [
+          {
+            "title": "RNN",
+            "url": "https://www.youtube.com/watch?v=eXJ3wW7QXSM"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 24,
+        "title": "LSTM Deep Explanation",
+        "videos": [
+          {
+            "title": "LSTM",
+            "url": "https://www.youtube.com/watch?v=YCzL96nL7j0"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 25,
+        "title": "GRU vs LSTM",
+        "videos": [
+          {
+            "title": "GRU vs LSTM",
+            "url": "https://www.youtube.com/watch?v=8HyCNIVRbSU"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 26,
+        "title": "Build LSTM in PyTorch",
+        "videos": [
+          {
+            "title": "Code LSTM",
+            "url": "https://www.youtube.com/watch?v=PNsK4mJgbb4"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 27,
+        "title": "Text Generation Project (LSTM)",
+        "videos": [
+          {
+            "title": "Text Gen",
+            "url": "https://www.youtube.com/watch?v=9zhrxE5PQgY"
+          }
+        ],
+        "practice": [],
+        "project": "Text Generation Project"
+      },
+      {
+        "id": 28,
+        "title": "Seq2Seq + Attention Intro",
+        "videos": [
+          {
+            "title": "Seq2Seq",
+            "url": "https://www.youtube.com/watch?v=Q2IYdwJr8wk"
+          }
+        ],
+        "practice": [],
+        "project": ""
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "WEEK 9 — NLP Fundamentals",
+    "description": "Goal: Understand language data, tokenization, embeddings.",
+    "days": [
+      {
+        "id": 1,
+        "title": "What is NLP?",
+        "videos": [
+          {
+            "title": "NLP Intro",
+            "url": "https://www.youtube.com/watch?v=8uOMragsRLo"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 2,
+        "title": "Text Preprocessing",
+        "videos": [
+          {
+            "title": "Preprocessing",
+            "url": "https://www.youtube.com/watch?v=u0d4gUBF8cA"
+          }
+        ],
+        "practice": [
+          "tokenize, clean, stopwords"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Word Embeddings",
+        "videos": [
+          {
+            "title": "Word2Vec, GloVe",
+            "url": "https://www.youtube.com/watch?v=ERibwqs9s1w"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 4,
+        "title": "Contextual Embeddings",
+        "videos": [
+          {
+            "title": "BERT Intro",
+            "url": "https://www.youtube.com/watch?v=xI0HHN5XKDo"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 5,
+        "title": "Sequence Models Refresher",
+        "videos": [
+          {
+            "title": "RNN/LSTM",
+            "url": "https://www.youtube.com/watch?v=8HyCNIVRbSU"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 6,
+        "title": "Attention Mechanism Intro",
+        "videos": [
+          {
+            "title": "Attention",
+            "url": "https://www.youtube.com/watch?v=IkYLRw8iy8s"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 7,
+        "title": "Mini Project (Text classification)",
+        "videos": [
+          {
+            "title": "Guide",
+            "url": "https://www.youtube.com/watch?v=OInkQPeDdwI"
+          }
+        ],
+        "practice": [],
+        "project": "Text classification mini project"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "WEEK 10 — Transformer Architecture",
+    "description": "Goal: Dive deep into Transformers — the backbone of LLMs.",
+    "days": [
+      {
+        "id": 8,
+        "title": "Original Transformer Paper",
+        "videos": [
+          {
+            "title": "Paper Walkthrough",
+            "url": "https://www.youtube.com/watch?v=4Bdc55j80l8"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 9,
+        "title": "Self-Attention Mechanism",
+        "videos": [
+          {
+            "title": "Deep Dive",
+            "url": "https://www.youtube.com/watch?v=jOmILPr7n9Y"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 10,
+        "title": "Encoder vs Decoder",
+        "videos": [
+          {
+            "title": "Architecture",
+            "url": "https://www.youtube.com/watch?v=cvqivXcS2cE"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 11,
+        "title": "Positional Encoding",
+        "videos": [
+          {
+            "title": "Explained",
+            "url": "https://www.youtube.com/watch?v=VqBbgh6CHms"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 12,
+        "title": "Multi-Head Attention",
+        "videos": [
+          {
+            "title": "Layer Norm, Residuals",
+            "url": "https://www.youtube.com/watch?v=TCzdKRsGhQI"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 13,
+        "title": "Building a Transformer",
+        "videos": [
+          {
+            "title": "Scratch Concept",
+            "url": "https://www.youtube.com/watch?v=TBrCGa5CzRs"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 14,
+        "title": "Mini Project",
+        "videos": [
+          {
+            "title": "Translate sentences",
+            "url": "https://www.youtube.com/watch?v=6jwI4jMunSg"
+          }
+        ],
+        "practice": [],
+        "project": "Translate simple sentences using transformer code"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "WEEK 11 — Pretrained Models & Fine-Tuning",
+    "description": "Goal: Use pretrained transformers, fine-tune, deploy.",
+    "days": [
+      {
+        "id": 15,
+        "title": "HuggingFace Transformers",
+        "videos": [
+          {
+            "title": "Overview",
+            "url": "https://www.youtube.com/watch?v=US5k2l29j1E"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 16,
+        "title": "Tokenizers",
+        "videos": [
+          {
+            "title": "HuggingFace",
+            "url": "https://www.youtube.com/watch?v=ercHu1aMkS0"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 17,
+        "title": "Fine-Tuning BERT",
+        "videos": [
+          {
+            "title": "Classification",
+            "url": "https://www.youtube.com/watch?v=V6ukK_-YRSA"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 18,
+        "title": "Fine-Tuning GPT",
+        "videos": [
+          {
+            "title": "Generation",
+            "url": "https://www.youtube.com/watch?v=Zm3oiXzS5nY"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 19,
+        "title": "RAG",
+        "videos": [
+          {
+            "title": "Retrieval Augmented Generation",
+            "url": "https://www.youtube.com/watch?v=EjSbkJ4RrR4"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 20,
+        "title": "Quantization",
+        "videos": [
+          {
+            "title": "Efficient Inference",
+            "url": "https://www.youtube.com/watch?v=yVbcPiddU2I"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 21,
+        "title": "Mini Project",
+        "videos": [
+          {
+            "title": "Fine-tune + Deploy",
+            "url": "https://www.youtube.com/watch?v=E0BIh7_Dph0"
+          }
+        ],
+        "practice": [],
+        "project": "Fine-tune model + deploy simple API"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "WEEK 12 — Build Your First Mini-LLM",
+    "description": "Goal: Build your own LLM pipeline.",
+    "days": [
+      {
+        "id": 22,
+        "title": "Tokenization & Embeddings",
+        "videos": [
+          {
+            "title": "Pipeline",
+            "url": "https://www.youtube.com/watch?v=Xrrro12Kgu8"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 23,
+        "title": "Build GPT-style Transformer",
+        "videos": [
+          {
+            "title": "PyTorch",
+            "url": "https://www.youtube.com/watch?v=8PzsHAKRQ9Y"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 24,
+        "title": "Train on Data",
+        "videos": [
+          {
+            "title": "Small dataset",
+            "url": "https://www.youtube.com/watch?v=zrGxV-TZn_0"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 25,
+        "title": "Text Generation",
+        "videos": [
+          {
+            "title": "Sampling strategies",
+            "url": "https://www.youtube.com/watch?v=XpqqjU7u5Y0"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 26,
+        "title": "Deploy Inference",
+        "videos": [
+          {
+            "title": "Endpoint + UI",
+            "url": "https://www.youtube.com/watch?v=1Dn2lQfE0CI"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 27,
+        "title": "Evaluate & Improve",
+        "videos": [
+          {
+            "title": "Perplexity, BLEU",
+            "url": "https://www.youtube.com/watch?v=Uk2KNC_Rj9Y"
+          }
+        ],
+        "practice": []
+      },
+      {
+        "id": 28,
+        "title": "Final Project",
+        "videos": [
+          {
+            "title": "Wrap-up",
+            "url": "https://www.youtube.com/watch?v=w8yWXqWQYmU"
+          }
+        ],
+        "practice": [],
+        "project": "Build, fine-tune, deploy your mini-LLM"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "WEEK 13 — Advanced Prompt Engineering & RAG",
+    "description": "Goal: Become cracked at prompting + understand RAG properly.",
+    "days": [
+      {
+        "id": 1,
+        "title": "Prompt Engineering 2.0",
+        "videos": [],
+        "practice": [
+          "System prompts",
+          "Instruction prompts",
+          "Chain-of-Thought"
+        ],
+        "project": "Build a prompt library"
+      },
+      {
+        "id": 2,
+        "title": "Advanced Prompt Patterns",
+        "videos": [],
+        "practice": [
+          "ReAct",
+          "Self-Consistency"
+        ],
+        "project": "Reusable prompt pack"
+      },
+      {
+        "id": 3,
+        "title": "RAG Concepts",
+        "videos": [],
+        "practice": [
+          "Why LLMs hallucinate",
+          "Inference flow"
+        ],
+        "project": "Architecture diagram for RAG"
+      },
+      {
+        "id": 4,
+        "title": "Vector Embeddings",
+        "videos": [],
+        "practice": [
+          "Cosine similarity"
+        ],
+        "project": "Generate embeddings for corpus"
+      },
+      {
+        "id": 5,
+        "title": "Vector Databases",
+        "videos": [],
+        "practice": [
+          "FAISS, Chroma, Pinecone"
+        ],
+        "project": "Create FAISS index locally"
+      },
+      {
+        "id": 6,
+        "title": "RAG Mini Project",
+        "videos": [],
+        "practice": [],
+        "project": "First RAG chatbot (local, offline)"
+      },
+      {
+        "id": 7,
+        "title": "Evaluation",
+        "videos": [],
+        "practice": [
+          "Retrieval tuning"
+        ],
+        "project": "Compare retrieval quality"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "WEEK 14 — Fine-Tuning & Custom Models",
+    "description": "Goal: Learn how companies fine-tune LLMs cheaply.",
+    "days": [
+      {
+        "id": 8,
+        "title": "Fine-tuning Foundations",
+        "videos": [],
+        "practice": [
+          "LoRA vs QLoRA",
+          "PEFT"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "QLoRA Training",
+        "videos": [],
+        "practice": [
+          "4-bit quantization"
+        ],
+        "project": "Load 7B model in 4-bit"
+      },
+      {
+        "id": 10,
+        "title": "Dataset Formatting",
+        "videos": [],
+        "practice": [
+          "JSONL format"
+        ],
+        "project": "Make 500-sample dataset"
+      },
+      {
+        "id": 11,
+        "title": "Fine-Tune (Hands-on)",
+        "videos": [],
+        "practice": [
+          "Use SFTTrainer"
+        ],
+        "project": "Fine-tune 1-7B model"
+      },
+      {
+        "id": 12,
+        "title": "Evaluation",
+        "videos": [],
+        "practice": [
+          "Perplexity",
+          "Benchmarks"
+        ],
+        "project": "Evaluate model vs base"
+      },
+      {
+        "id": 13,
+        "title": "Advanced Techniques",
+        "videos": [],
+        "practice": [
+          "DPO",
+          "RLHF Lite"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Mini Project",
+        "videos": [],
+        "practice": [],
+        "project": "Fine-Tuned Assistant to your style"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "WEEK 15 — LLM Deployment & APIs",
+    "description": "Goal: Make your LLM usable in real life.",
+    "days": [
+      {
+        "id": 15,
+        "title": "Model Serving",
+        "videos": [],
+        "practice": [
+          "vLLM",
+          "FastAPI"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Build LLM API",
+        "videos": [],
+        "practice": [
+          "Inference endpoint"
+        ],
+        "project": "Host your own ChatGPT-like API"
+      },
+      {
+        "id": 17,
+        "title": "UI Development",
+        "videos": [],
+        "practice": [
+          "Simple HTML/React"
+        ],
+        "project": "ChatGPT clone frontend"
+      },
+      {
+        "id": 18,
+        "title": "Deploy Full RAG App",
+        "videos": [],
+        "practice": [],
+        "project": "Host RAG chatbot online"
+      },
+      {
+        "id": 19,
+        "title": "Caching & Rate Limiting",
+        "videos": [],
+        "practice": [
+          "Token caching"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Observability",
+        "videos": [],
+        "practice": [
+          "Logs",
+          "Metrics"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Mini Project",
+        "videos": [],
+        "practice": [],
+        "project": "Deploy Full LLM App with RAG/UI/API"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "WEEK 16 — Advanced AI Engineering",
+    "description": "Goal: Become end-to-end AI engineer level.",
+    "days": [
+      {
+        "id": 22,
+        "title": "Agents & Tools",
+        "videos": [],
+        "practice": [
+          "Function calling"
+        ],
+        "project": "LLM with live tool execution"
+      },
+      {
+        "id": 23,
+        "title": "Multi-Agent Systems",
+        "videos": [],
+        "practice": [
+          "Supervisor/Worker"
+        ],
+        "project": "2-agent pipeline"
+      },
+      {
+        "id": 24,
+        "title": "Context Optimization",
+        "videos": [],
+        "practice": [
+          "Rope Scaling",
+          "FlashAttention"
+        ]
+      },
+      {
+        "id": 25,
+        "title": "LLM Security",
+        "videos": [],
+        "practice": [
+          "Prompt injection"
+        ],
+        "project": "Add guardrails"
+      },
+      {
+        "id": 26,
+        "title": "Performance Optimization",
+        "videos": [],
+        "practice": [
+          "Quantization",
+          "KV-caching"
+        ]
+      },
+      {
+        "id": 27,
+        "title": "Capstone Build Day",
+        "videos": [],
+        "practice": [],
+        "project": "Build Personal AI Tutor / Coder / Search Engine"
+      },
+      {
+        "id": 28,
+        "title": "Final Deployment",
+        "videos": [],
+        "practice": [
+          "GitHub",
+          "README",
+          "Demo"
+        ],
+        "project": "Publish Portfolio"
+      }
+    ]
+  }
+]

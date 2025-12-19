@@ -1,0 +1,162 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.header {
+    margin-bottom: var(--spacing-lg);
+
+    h1 {
+        font-size: 24px;
+        color: var(--primary);
+        margin-bottom: 8px;
+    }
+
+    p {
+        color: var(--text-muted);
+    }
+}
+
+.contentGrid {
+    display: flex;
+    gap: var(--spacing-lg);
+    flex: 1;
+    min-height: 0;
+}
+
+.daysList {
+    width: 250px;
+    overflow-y: auto;
+    padding-right: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.dayCard {
+    cursor: pointer;
+    border: 1px solid transparent;
+
+    &:hover {
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    h3 {
+        font-size: 14px;
+        margin-top: 4px;
+    }
+
+    span {
+        font-size: 12px;
+        color: var(--text-muted);
+        text-transform: uppercase;
+    }
+}
+
+.activeDay {
+    border-color: var(--primary);
+    background: rgba(0, 243, 255, 0.05);
+}
+
+.dayContent {
+    flex: 1;
+    overflow-y: auto;
+
+    .dayDetail {
+        padding-bottom: 40px;
+    }
+}
+
+.section {
+    margin-bottom: var(--spacing-xl);
+
+    h3 {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 18px;
+        margin-bottom: var(--spacing-md);
+        color: var(--text-main);
+    }
+
+    .icon {
+        font-size: 14px;
+        color: var(--secondary);
+    }
+}
+
+.videoList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.videoItem {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 12px;
+}
+
+.videoTitle {
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.videoEmbed {
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    padding-bottom: 56.25%;
+    /* 16:9 Aspect Ratio */
+    height: 0;
+
+    iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+.taskList {
+    list-style: none;
+}
+
+.taskItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.checkbox {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 18px;
+    cursor: pointer;
+
+    &:hover {
+        color: var(--primary);
+    }
+}
+
+.projectCard {
+    border-top: 2px solid var(--secondary);
+
+    h3 {
+        color: var(--secondary);
+        margin-bottom: 8px;
+    }
+}
+
+.loading {
+    text-align: center;
+    padding: 50px;
+    color: var(--text-muted);
+}

@@ -1,0 +1,84 @@
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    margin-bottom: var(--spacing-xl);
+
+    h1 {
+        font-size: 28px;
+        color: var(--text-main);
+        margin-bottom: 8px;
+    }
+
+    p {
+        color: var(--text-muted);
+    }
+}
+
+.contestList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.contestCard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md) var(--spacing-lg) !important;
+
+    &:hover {
+        background: var(--bg-card-hover);
+        transform: translateX(4px);
+    }
+}
+
+.contestInfo {
+    h3 {
+        font-size: 16px;
+        margin: 8px 0;
+        color: var(--text-main);
+    }
+
+    .time {
+        font-size: 13px;
+        color: var(--text-muted);
+    }
+}
+
+.siteBadge {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.actions {
+    display: flex;
+    gap: var(--spacing-sm);
+
+    button,
+    a {
+        background: rgba(255, 255, 255, 0.05);
+        border: none;
+        color: var(--text-muted);
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.2s;
+        font-size: 14px;
+
+        &:hover {
+            background: var(--primary);
+            color: #000;
+        }
+    }
+}
